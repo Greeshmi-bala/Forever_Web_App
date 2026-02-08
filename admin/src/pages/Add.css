@@ -1,0 +1,110 @@
+.add {
+  width: 70%;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.add-section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* Upload */
+.upload-row {
+  display: flex;
+  gap: 15px;
+}
+
+.upload-box {
+  width: 90px;
+  height: 90px;
+  border: 1px dashed #d1d1d1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.upload-box img {
+  width: 30px;
+  opacity: 0.6;
+}
+
+.upload-box p {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 4px;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+/* Category row */
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Sizes */
+.sizes {
+  display: flex;
+  gap: 10px;
+}
+
+.sizes span {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* ✅ Bestseller FIX */
+.bestseller {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.bestseller input {
+  width: auto;
+  cursor: pointer;
+}
+
+.bestseller label {
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Button */
+.add-btn {
+  background: black;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  cursor: pointer;
+}
+.sizes span.active {
+  background: black;
+  color: white;
+  border-color: black;
+}

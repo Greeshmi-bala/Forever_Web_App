@@ -1,0 +1,117 @@
+/* Google Fonts — MUST be first */
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap");
+
+/* Tailwind */
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Outfit", sans-serif;
+  }
+}
+
+/* ============================= */
+/* PLACE ORDER PAGE STYLES */
+/* ============================= */
+
+.input {
+  width: 100%;
+  border: 1px solid #e5e7eb;
+  padding: 12px 14px;
+  font-size: 14px;
+  outline: none;
+  background-color: white;
+}
+
+.input::placeholder {
+  color: #9ca3af;
+}
+
+.input:focus {
+  border-color: #000;
+}
+
+/* Payment method boxes */
+.payment-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #e5e7eb;
+  padding: 12px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  background-color: white;
+  transition: all 0.2s ease;
+}
+
+.payment-box:hover {
+  border-color: #000;
+}
+
+.payment-box.active {
+  border-color: #000;
+}
+
+/* ========================= */
+/* Welcome Hanging Charm */
+/* ========================= */
+
+.welcome-charm {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  animation: fadeIn 0.6s ease;
+}
+
+.rope {
+  width: 2px;
+  height: 60px;
+  background-color: #d1d5db;
+  margin: 0 auto;
+}
+
+.charm-box {
+  background: white;
+  padding: 16px 22px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  text-align: center;
+  position: relative;
+  transform-origin: top center;
+  animation: swing 3s ease-in-out infinite;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.close-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  color: #9ca3af;
+}
+
+.close-btn:hover {
+  color: black;
+}
+
+/* Swing animation */
+@keyframes swing {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(1.5deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-1.5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
